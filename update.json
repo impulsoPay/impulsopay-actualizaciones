@@ -1,6 +1,6 @@
 {
-  "version": "3.1.0",
-  "download_url": "https://github.com/impulsoPay/impulsopay-actualizaciones/raw/main/versiones/v3.1.0/impulsopay-landing.zip",
-  "notas": "Nueva sección Más servicios: cajeros ATM y certificaciones para restaurantes con Lujan Business Services (cada una se puede ocultar en Ajustes); enlace Servicios en el menú",
-  "fecha": "2026-10-26"
+  "version": "3.2.0",
+  "download_url": "https://github.com/impulsoPay/impulsopay-actualizaciones/raw/main/versiones/v3.2.0/impulsopay-landing.zip",
+  "notas": "Nueva terminal Newland X800 en la sección de equipos (dos pantallas, mostrador); equipos en 3 columnas en computadora",
+  "fecha": "2026-11-28"
 }
